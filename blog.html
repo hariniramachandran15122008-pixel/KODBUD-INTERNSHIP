@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>My Blog</title>
+<link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+<style>
+  body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #f4f6f8;
+    margin: 0;
+    padding: 30px;
+    color: #222;
+  }
+
+  h1 {
+    text-align: center;
+    font-family: 'Merriweather', serif;
+    color: #1f3b57;
+  }
+
+  .blog-container {
+    max-width: 700px;
+    margin: 30px auto;
+  }
+
+  .post {
+    background-color: white;
+    padding: 25px 30px;
+    border-radius: 10px;
+    margin-bottom: 25px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+  }
+
+  .post:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 6px 16px rgba(0,0,0,0.15);
+  }
+
+  .post h2 {
+    font-family: 'Merriweather', serif;
+    margin-bottom: 5px;
+    color: #1f3b57;
+  }
+
+  .post .meta {
+    font-size: 13px;
+    color: #888;
+    margin-bottom: 15px;
+  }
+
+  .post p {
+    line-height: 1.6;
+    color: #444;
+  }
+</style>
+</head>
+<body>
+
+  <h1>My Web Development Journey</h1>
+
+  <div class="blog-container">
+
+    <div class="post">
+      <h2>Getting Started with HTML & CSS</h2>
+      <div class="meta">By Harini R | July 1, 2026</div>
+      <p>Starting my web development journey was both exciting and overwhelming. In this post, I share my first steps into HTML structure and CSS styling, and how building a simple portfolio page helped everything click together.</p>
+    </div>
+
+    <div class="post">
+      <h2>Working with APIs in JavaScript</h2>
+      <div class="meta">By Harini R | July 3, 2026</div>
+      <p>One of the biggest milestones in my learning was building a weather app that fetches live data using the OpenWeatherMap API. This post covers what I learned about fetch requests, JSON parsing, and handling errors gracefully.</p>
+    </div>
+
+    <div class="post">
+      <h2>Building Real Projects with LocalStorage</h2>
+      <div class="meta">By Harini R | July 4, 2026</div>
+      <p>From a to-do list to a student management dashboard, localStorage became my go-to tool for making small web apps feel persistent and real. Here's how I used it across multiple projects.</p>
+    </div>
+
+  </div>
+
+</body>
+</html>
